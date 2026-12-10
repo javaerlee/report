@@ -1,0 +1,73 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-12-10 18:41:41.872
+  package: com.tencent.qqmusic
+    Historical Process Exit for uid=0
+        ApplicationExitInfo #0:
+          timestamp=2026-12-09 09:53:16.884 pid=18907 realUid=99003 packageUid=10301 definingUid=10256 user=0
+          process=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=400 pss=247MB rss=390MB description=o-kill(40) state=empty trace=null
+    Historical Process Exit for uid=10301
+        ApplicationExitInfo #0:
+          timestamp=2026-12-10 19:25:26.436 pid=16531 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=300 pss=159MB rss=235MB description=o-kill(40) state=empty trace=null
+        ApplicationExitInfo #1:
+          timestamp=2026-12-10 19:25:26.353 pid=16502 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=125 pss=136MB rss=229MB description=o-kill(40) state=empty trace=null
+        ApplicationExitInfo #2:
+          timestamp=2026-12-10 18:55:05.260 pid=28265 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=300 pss=754MB rss=0.88GB description=o-kill(40) state=empty trace=null
+        ApplicationExitInfo #3:
+          timestamp=2026-12-10 18:55:05.170 pid=28405 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=125 pss=300MB rss=276MB description=o-kill(40) state=empty trace=null
+        ApplicationExitInfo #4:
+          timestamp=2026-12-10 00:53:17.827 pid=23435 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=300 pss=0.00 rss=0.00 description=o-kill(40) state=empty trace=null
+        ApplicationExitInfo #5:
+          timestamp=2026-12-10 00:53:17.736 pid=23614 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=125 pss=0.00 rss=0.00 description=o-kill(40) state=empty trace=null
+        ApplicationExitInfo #6:
+          timestamp=2026-12-10 00:53:09.526 pid=21331 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=13 (OTHER KILLS BY SYSTEM) subreason=2002 (UNKNOWN) status=0
+          importance=125 pss=0.00 rss=0.00 description=stop com.tencent.qqmusic due to o-stop(2) state=empty trace=null
+        ApplicationExitInfo #7:
+          timestamp=2026-12-10 00:53:09.502 pid=21185 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=13 (OTHER KILLS BY SYSTEM) subreason=2002 (UNKNOWN) status=0
+          importance=125 pss=0.00 rss=0.00 description=stop com.tencent.qqmusic due to o-stop(2) state=empty trace=null
+        ApplicationExitInfo #8:
+          timestamp=2026-12-10 00:52:54.198 pid=21733 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=13 (OTHER KILLS BY SYSTEM) subreason=2002 (UNKNOWN) status=0
+          importance=125 pss=111MB rss=123MB description=stop com.tencent.qqmusic due to o-stop(2) state=empty trace=null
+        ApplicationExitInfo #9:
+          timestamp=2026-12-10 00:52:54.180 pid=21750 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=13 (OTHER KILLS BY SYSTEM) subreason=2002 (UNKNOWN) status=0
+          importance=125 pss=126MB rss=121MB description=stop com.tencent.qqmusic due to o-stop(2) state=empty trace=null
+        ApplicationExitInfo #10:
+          timestamp=2026-12-09 09:53:16.967 pid=15902 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=300 pss=859MB rss=1.1GB description=o-kill(40) state=71 bytes trace=null
+        ApplicationExitInfo #11:
+          timestamp=2026-12-09 09:53:16.901 pid=16144 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=125 pss=139MB rss=325MB description=o-kill(40) state=empty trace=null
+        ApplicationExitInfo #12:
+          timestamp=2026-12-09 00:45:25.624 pid=30016 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=300 pss=50MB rss=124MB description=stop com.tencent.qqmusic due to installPackageLI state=empty trace=null
+        ApplicationExitInfo #13:
+          timestamp=2026-12-09 00:45:25.283 pid=29813 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=400 pss=79MB rss=132MB description=stop com.tencent.qqmusic due to installPackageLI state=empty trace=null
+        ApplicationExitInfo #14:
+          timestamp=2026-12-08 12:54:33.522 pid=21930 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=300 pss=777MB rss=1.0GB description=o-kill(40) state=71 bytes trace=null
+        ApplicationExitInfo #15:
+          timestamp=2026-12-08 12:54:33.479 pid=15859 realUid=10301 packageUid=10301 definingUid=10301 user=0
+          process=com.tencent.qqmusic:QQPlayerService reason=13 (OTHER KILLS BY SYSTEM) subreason=2040 (UNKNOWN) status=0
+          importance=125 pss=190MB rss=400MB description=o-kill(40) state=empty trace=null
